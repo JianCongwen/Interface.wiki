@@ -1,4 +1,4 @@
-* 地址:/api/v2/customer/doctors/{id}
+* 地址:/api/v2/customer/doctors/{id}?longitude=0&latitude=0
 * 参数: id    医生id
 * 请求方式: GET
 * 返回: 
@@ -44,8 +44,8 @@
 		"secDepartment":"心血管内科",
 		"serviceScore":"4.00",
 		"title":"主治医师",
-		"videoPrice":" ",
-		"voicePrice":" "
+		"videoPrice":"0",
+		"voicePrice":"0"
 	}
 }
 
