@@ -1,7 +1,7 @@
-地址:/api/v2/customer/doctors/{id}
-参数: id    医生id
-请求方式: GET
-返回: 
+* 地址:/api/v2/customer/doctors/{id}
+* 参数: id    医生id
+* 请求方式: GET
+* 返回: 
 {
 	"errcode":0,
 	"errmsg":"OK",
@@ -49,7 +49,7 @@
 	}
 }
 
-返回值意义:
+* 返回值意义:
     doctorId: 医生Id
     areasName: 医生所在地区(图上好像没有)
     doctorName: 医生姓名
