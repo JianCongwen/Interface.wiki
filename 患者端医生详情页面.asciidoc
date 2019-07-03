@@ -70,6 +70,8 @@
     articleList: 文章列表
         articleId: 文章Id
         title :  文章标题
+        type: 文章分类
+        outUrl: 文章外链
     evaluateList: 评价列表
         name: 评价人姓名
         medicalScore:  医术评分
