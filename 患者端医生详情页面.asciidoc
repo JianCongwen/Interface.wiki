@@ -6,43 +6,102 @@
 	"errcode":0,
 	"errmsg":"OK",
 	"result":{
-		"areasName":"北京市市辖区东城区",
+		"areasName":"北京市市辖区朝阳区",
 		"articleList":[
 			{
-				"articleId":46,
-				"title":"我是测试直播"
+				"articleId":4,
+				"comCount":0,
+				"imgList":[
+					{
+						"url":"https://www.baixingyisheng.com/upload/atricleImage/20181205/2018120516380001219061.jpeg"
+					}
+				],
+				"isPay":1,
+				"outUrl":" ",
+				"payCount":1,
+				"publisherName":"张璐",
+				"publisherPhoto":"customerPhoto/20181205/2018120514440001826629.png",
+				"title":"付红包搜索号码领支付红包搜索号码领支付红包",
+				"type":2,
+				"zanCount":0
 			},
 			{
-				"articleId":45,
-				"title":"视频直播"
+				"articleId":18,
+				"comCount":0,
+				"imgList":[
+					{
+						"url":"http://192.168.50.145:8080/upload/atricleImage/20181206/2018120617320000597341.jpeg"
+					}
+				],
+				"isPay":1,
+				"outUrl":" ",
+				"payCount":3,
+				"publisherName":"张璐",
+				"publisherPhoto":"customerPhoto/20181205/2018120514440001826629.png",
+				"title":"风一更",
+				"type":1,
+				"zanCount":0
 			},
 			{
-				"articleId":23,
-				"title":"馍馍"
+				"articleId":12,
+				"comCount":0,
+				"imgList":[],
+				"isPay":0,
+				"outUrl":" ",
+				"payCount":0,
+				"publisherName":"张璐",
+				"publisherPhoto":"customerPhoto/20181205/2018120514440001826629.png",
+				"title":"#生命科学#面朝阳光",
+				"type":2,
+				"zanCount":0
 			}
 		],
-		"begood":"擅长各种疑难杂症",
-		"brief":"我是个理性的人",
+		"begood":"入冬后要多喝这道汤，一年四季不咳嗽，可惜很多人都没喝过。进入冬季后，南方的天气也是越来越冷了，虽然说不会像北方的下雪，但是大冷天的，人的免疫下降，容易上火引起感冒，发热，咳嗽，遇到这些情况，除了要多喝热的开水，还要吃一些中药调理一下，但是经常吃药对我们的身体还是有多多少少的影响的，要我遇到比如感冒咳嗽之类的，我一般都会做这道汤，不同季节搭配的食材也不一样，冷天我们家老少都爱喝，清热去火。",
+		"brief":"入冬后要多喝这道汤，一年四季不咳嗽，可惜很多人都没喝过。进入冬季后，南方的天气也是越来越冷了，虽然说不会像北方的下雪，但是大冷天的，人的免疫下降，容易上火引起感冒，发热，咳嗽，遇到这些情况，除了要多喝热的开水，还要吃一些中药调理一下，但是经常吃药对我们的身体还是有多多少少的影响的，要我遇到比如感冒咳嗽之类的，我一般都会做这道汤，不同季节搭配的食材也不一样，冷天我们家老少都爱喝，清热去火。入冬后要多喝这道汤，一年四季不咳嗽，可惜很多人都没喝过。进入冬季后，南方的天气也是越来越冷了，虽然说不会像北方的下雪，但是大冷天的，人的免疫下降，容易上火引起感冒，发热，咳嗽，遇到这些情况，除了要多喝热的开水，还要吃一些中药调理一下，但是经常吃药对我们的身体还是有多多少少的影响的，要我遇到比如感冒咳嗽之类的，我一般都会做这道汤，不同季节搭配的食材也不一样，冷天我们家老少都爱喝，清热去火。入冬后要多喝这道汤，一年四季不咳嗽，可惜很多人都没喝过。进入冬季后，南方的天气也是越来越冷了，虽然说不会像北方的下雪，但是大冷天的，人的免疫下降，容易上火引起感冒，发热，咳嗽，遇到这些情况，除了要多喝热的开水，还要吃一",
 		"department":"内科",
 		"distance":"-1",
-		"doctorId":5,
-		"doctorName":"康琳医生A",
+		"doctorId":3,
+		"doctorName":"张璐",
 		"evaluateList":[
 			{
-				"dateTime":"2018-12-05 17:54:58",
+				"dateTime":"2018-12-06 10:39:19",
+				"medicalScore":"5",
+				"name":"刘**",
+				"serviceScore":"5"
+			},
+			{
+				"dateTime":"2018-12-06 11:00:34",
+				"medicalScore":"5",
+				"name":"李**",
+				"serviceScore":"5"
+			},
+			{
+				"dateTime":"2018-12-06 13:30:57",
 				"medicalScore":"5",
 				"name":"兰**",
-				"serviceScore":"4"
+				"serviceScore":"5"
+			},
+			{
+				"dateTime":"2018-12-06 13:33:20",
+				"medicalScore":"5",
+				"name":"兰**",
+				"serviceScore":"5"
+			},
+			{
+				"dateTime":"2018-12-06 13:34:01",
+				"medicalScore":"5",
+				"name":"兰**",
+				"serviceScore":"5"
 			}
 		],
 		"facePrice":"1.00",
-		"hospital":"北京医院",
+		"hospital":"北京大爱惠民医院",
 		"inLinePrice":"1.00",
 		"isFollow":0,
-		"medicalScore":"5.00",
-		"photoUrl":"customerPhoto/20181205/2018120516320005898341.jpg",
-		"secDepartment":"心血管内科",
-		"serviceScore":"4.00",
+		"medicalScore":"4.88",
+		"photoUrl":"customerPhoto/20181205/2018120514440001826629.png",
+		"secDepartment":"呼吸内科",
+		"serviceScore":"4.88",
 		"title":"主治医师",
 		"videoPrice":"0",
 		"voicePrice":"0"
@@ -68,10 +127,17 @@
     medicalScore:  医术评分
     serviceScore: 服务评分
     articleList: 文章列表
-        articleId: 文章Id
-        title :  文章标题
-        type: 文章分类
-        outUrl: 文章外链
+        Integer articleId;
+        String title;
+        int type;
+        String outUrl;
+        int isPay;// 是否付费 1 付费, 0 免费
+        List<Images> imgList;
+        int zanCount;//点赞数
+        int comCount;//评论数
+        int payCount;//付费人数
+        String publisherName;
+        String publisherPhoto;
     evaluateList: 评价列表
         name: 评价人姓名
         medicalScore:  医术评分
