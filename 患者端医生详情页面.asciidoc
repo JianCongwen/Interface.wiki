@@ -104,7 +104,8 @@
 		"serviceScore":"4.88",
 		"title":"主治医师",
 		"videoPrice":"0",
-		"voicePrice":"0"
+		"voicePrice":"0",
+                "orderCount":0
 	}
 }
 
@@ -126,6 +127,7 @@
     isFollow:  是否关注  1表示关注  0 表示没有关注
     medicalScore:  医术评分
     serviceScore: 服务评分
+    orderCount: 已诊人数
     articleList: 文章列表
         Integer articleId;
         String title;
