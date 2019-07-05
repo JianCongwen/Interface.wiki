@@ -17,6 +17,7 @@
 					}
 				],
 				"isPay":1,
+                                "price":"10",
 				"outUrl":" ",
 				"payCount":1,
 				"publisherName":"张璐",
@@ -35,6 +36,7 @@
 					}
 				],
 				"isPay":1,
+                                "price":"10",
 				"outUrl":" ",
 				"payCount":3,
 				"publisherName":"张璐",
@@ -49,6 +51,7 @@
 				"comCount":0,
 				"imgList":[],
 				"isPay":0,
+                                "price":"0",
 				"outUrl":" ",
 				"payCount":0,
 				"publisherName":"张璐",
@@ -145,6 +148,7 @@
         int type;
         String outUrl;
         int isPay;// 是否付费 1 付费, 0 免费
+        String price; 价格
         List<Images> imgList;
         int zanCount;//点赞数
         int isZan;//是否点赞  0 否
