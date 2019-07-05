@@ -1,6 +1,10 @@
 * 接口地址:/api/v2/pay/complain
 * 请求参数: payRecordId 订单Id(选其一)
-          ++ orderNo     订单号(选其一)
+           
+
+----
+
+orderNo     订单号(选其一)
            describe    描述
            imgFiles    图片列表
                url     图片
