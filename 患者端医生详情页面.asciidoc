@@ -23,7 +23,8 @@
 				"publisherPhoto":"customerPhoto/20181205/2018120514440001826629.png",
 				"title":"付红包搜索号码领支付红包搜索号码领支付红包",
 				"type":2,
-				"zanCount":0
+				"zanCount":0,
+				"isZan":0
 			},
 			{
 				"articleId":18,
@@ -40,7 +41,8 @@
 				"publisherPhoto":"customerPhoto/20181205/2018120514440001826629.png",
 				"title":"风一更",
 				"type":1,
-				"zanCount":0
+				"zanCount":0,
+				"isZan":0
 			},
 			{
 				"articleId":12,
@@ -53,7 +55,8 @@
 				"publisherPhoto":"customerPhoto/20181205/2018120514440001826629.png",
 				"title":"#生命科学#面朝阳光",
 				"type":2,
-				"zanCount":0
+				"zanCount":0,
+				"isZan":0
 			}
 		],
 		"begood":"入冬后要多喝这道汤，一年四季不咳嗽，可惜很多人都没喝过。进入冬季后，南方的天气也是越来越冷了，虽然说不会像北方的下雪，但是大冷天的，人的免疫下降，容易上火引起感冒，发热，咳嗽，遇到这些情况，除了要多喝热的开水，还要吃一些中药调理一下，但是经常吃药对我们的身体还是有多多少少的影响的，要我遇到比如感冒咳嗽之类的，我一般都会做这道汤，不同季节搭配的食材也不一样，冷天我们家老少都爱喝，清热去火。",
@@ -104,7 +107,11 @@
 		"serviceScore":"4.88",
 		"title":"主治医师",
 		"videoPrice":"0",
+		"videoBegin":"0",
+                "videoEnd":"0",
 		"voicePrice":"0",
+                "voiceBegin":"0",
+		"voiceEnd":"0",
                 "orderCount":0
 	}
 }
@@ -121,7 +128,11 @@
     inLinePrice: 在线问诊价格 为0时表示未开启次功能
     facePrice: 预约面诊
     voicePrice:  语音问诊
+    voiceBegin: 语音问诊开始时间
+    voiceEnd: 语音问诊结束时间
     videoPrice: 视频问诊
+    videoBegin: 视频问诊开始时间
+    videoEnd: 视频问诊结束时间
     brief:  医生简介
     distance:  距离
     isFollow:  是否关注  1表示关注  0 表示没有关注
@@ -136,6 +147,7 @@
         int isPay;// 是否付费 1 付费, 0 免费
         List<Images> imgList;
         int zanCount;//点赞数
+        int isZan;//是否点赞  0 否
         int comCount;//评论数
         int payCount;//付费人数
         String publisherName;
