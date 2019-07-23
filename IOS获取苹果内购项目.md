@@ -7,19 +7,23 @@
 	"result":[
 		{
 			"id":"bx_recharge100",
-			"desc":"充值100个健康豆"
+			"price":"128",
+			"desc":"100健康豆"
 		},
 		{
 			"id":"bx_recharge300",
-			"desc":"充值300个健康豆"
+			"price":"388",
+			"desc":"300健康豆"
 		},
 		{
 			"id":"bx_recharge500",
-			"desc":"充值500个健康豆"
+			"price":"648",
+			"desc":"500健康豆"
 		},
 		{
 			"id":"bx_recharge800",
-			"desc":"充值800个健康豆"
+			"price":"1048",
+			"desc":"800健康豆"
 		}
 	]
 }
